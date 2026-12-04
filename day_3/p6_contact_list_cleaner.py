@@ -1,4 +1,4 @@
-print("Enter no. of records: ")
+print("Enter no. of records:")
 
 n = int(input())
 
